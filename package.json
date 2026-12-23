@@ -1,0 +1,11 @@
+{
+  "name": "the-floating-magnet",
+  "version": "1.0.0",
+  "description": "A bilingual (English–Arabic) interactive reading lesson: video, vocabulary, listening, simulator, crossword, quiz and homework.",
+  "private": true,
+  "homepage": "https://the-floating-magnet.vercel.app",
+  "keywords": ["english", "arabic", "education", "interactive", "rtl", "pwa", "simulator"],
+  "scripts": {
+    "start": "npx --yes serve . -l 3000"
+  }
+}

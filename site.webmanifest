@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "The Floating Magnet — Interactive English Lesson",
+  "short_name": "Floating Magnet",
+  "description": "A bilingual English–Arabic interactive lesson: video, vocabulary, listening, simulator, crossword, quiz and homework.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "lang": "en",
+  "dir": "auto",
+  "background_color": "#DFF8FE",
+  "theme_color": "#13BCFF",
+  "categories": ["education", "kids"],
+  "icons": [
+    { "src": "meta/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "meta/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "meta/maskable-icon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "meta/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "shortcuts": [
+    { "name": "Floating Magnet Simulator", "short_name": "Simulator", "url": "/#lab", "icons": [{ "src": "meta/android-chrome-192x192.png", "sizes": "192x192" }] },
+    { "name": "Picture Crossword", "short_name": "Crossword", "url": "/#cross", "icons": [{ "src": "meta/android-chrome-192x192.png", "sizes": "192x192" }] },
+    { "name": "Watch the video lesson", "short_name": "Video", "url": "/#watch", "icons": [{ "src": "meta/android-chrome-192x192.png", "sizes": "192x192" }] }
+  ]
+}
